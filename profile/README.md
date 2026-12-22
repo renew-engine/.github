@@ -12,7 +12,7 @@
 
 **renew is a game engine in Rust for building and testing games from the command line.**
 Run a game in a window, capture a frame to PNG, or simulate thousands of ticks without a GPU.
-The same commands return JSON for scripts, continuous integration and the
+The CLI returns JSON for build scripts and continuous integration. Connect coding assistants with the
 [MCP server](https://github.com/renew-engine/renew/tree/main/tools/mcp).
 
 [![A runner crosses a rope bridge in the 2D platformer](https://raw.githubusercontent.com/renew-engine/renew/v0.3.0/samples/showcase/platformer.gif)](https://renew-engine.github.io/renew/showcase.html)
@@ -43,5 +43,5 @@ matched all 21 engine digests across Windows, Linux, macOS, Android and iOS.
 - [Create a game](https://github.com/renew-engine/renew#quick-start) from a 2D, 3D, UI or headless template.
 - [Contribute](https://github.com/renew-engine/renew/blob/main/CONTRIBUTING.md) or [report an issue](https://github.com/renew-engine/renew/issues).
 
-renew is in early development. APIs can change between releases.
+Pin `v0.3.0` to reproduce these examples. APIs can change between releases.
 [Apache-2.0](https://github.com/renew-engine/renew/blob/main/LICENSE) · [Website](https://renew-engine.github.io/renew/) · [CI](https://github.com/renew-engine/renew/actions/workflows/ci.yml)
