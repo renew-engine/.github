@@ -3,45 +3,45 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/renew-banner-wide.svg">
   <source media="(prefers-color-scheme: light)" srcset="assets/renew-banner-wide-light.svg">
-  <img src="assets/renew-banner-wide.svg" alt="renew, an AI-first game engine in Rust" width="820">
+  <img src="assets/renew-banner-wide.svg" alt="renew, an open-source game engine in Rust" width="820">
 </picture>
 
-<br>
-<br>
-
-### A game engine in Rust, built to be *operated*
-
-<br>
+**[Engine](https://github.com/renew-engine/renew)** · **[Download 0.3.0](https://github.com/renew-engine/renew/releases/tag/v0.3.0)** · **[Getting started](https://renew-engine.github.io/renew/getting-started.html)** · **[Showcase](https://renew-engine.github.io/renew/showcase.html)**
 
 </div>
 
-Most engines are built around an editor, and everything else reaches the engine through whatever
-that editor exposes. renew is built the other way around. Every capability is a library with a
-command-line face and machine-readable output, so a developer at a terminal, a build script, a CI
-job and an autonomous agent all drive it the same way. That is what *AI-first* means here.
+**renew is a game engine in Rust for building and testing games from the command line.**
+Run a game in a window, capture a frame to PNG, or simulate thousands of ticks without a GPU.
+The same commands return JSON for scripts, continuous integration and the
+[MCP server](https://github.com/renew-engine/renew/tree/main/tools/mcp).
 
-The simulation underneath is bit-deterministic: same build, same seed, same inputs, same result,
-byte for byte. CI checks that on five targets at once, desktop and mobile, and a digest that
-differs anywhere fails the build.
+[![A runner crosses a rope bridge in the 2D platformer](https://raw.githubusercontent.com/renew-engine/renew/v0.3.0/samples/showcase/platformer.gif)](https://renew-engine.github.io/renew/showcase.html)
 
-<table>
-<tr>
-<td width="33%"><img src="assets/shot-arena.png" alt="A voxel arena seen from above, its walls and floor lit"></td>
-<td width="33%"><img src="assets/shot-digging.png" alt="First-person view of a voxel floor with a block broken out of it and debris particles"></td>
-<td width="33%"><img src="assets/shot-glide.png" alt="A side-scrolling game frame: a yellow bird between green pipes on a blue sky"></td>
-</tr>
-</table>
+## What's in 0.3.0
 
-<sub>Left and centre: <code>cube</code>. Right: <code>glide</code>. Two of the six samples that ship with the engine, and each picture was produced by the sample it shows.</sub>
+The platformer above combines tile maps, fixed-point physics, behaviour trees and 2D lighting.
+The [driving and character demos](https://github.com/renew-engine/renew/tree/v0.3.0/samples/showcase)
+show how tyres and suspension, stairs and moving platforms work in 3D. The release also adds
+multiplayer prediction and rollback, plus MP3 and Ogg Vorbis decoding.
 
-<div align="center">
+## Try it without a GPU
 
-<br>
+With [Rust](https://rustup.rs/) 1.97 or newer, run the same six gameplay simulations used in CI.
 
-## **[github.com/renew-engine/renew](https://github.com/renew-engine/renew)**
+```sh
+git clone --branch v0.3.0 --depth 1 https://github.com/renew-engine/renew
+cd renew
+cargo run --locked -p renew-sample-gameplay
+```
 
-Apache-2.0&nbsp; · &nbsp;Published at 0.1.1&nbsp; · &nbsp;Early development
+Each simulation prints a digest of its state history. The [release checks](https://github.com/renew-engine/renew/actions/runs/51080902556)
+matched all 21 engine digests across Windows, Linux, macOS, Android and iOS.
 
-[![CI](https://github.com/renew-engine/renew/actions/workflows/ci.yml/badge.svg)](https://github.com/renew-engine/renew/actions/workflows/ci.yml) [![Nightly checks](https://github.com/renew-engine/renew/actions/workflows/nightly-checks.yml/badge.svg)](https://github.com/renew-engine/renew/actions/workflows/nightly-checks.yml)
+## Explore the engine
 
-</div>
+- Choose from [57 Rust crates](https://github.com/renew-engine/renew/tree/main/crates). Five form the core and the other 52 are optional.
+- [Create a game](https://github.com/renew-engine/renew#quick-start) from a 2D, 3D, UI or headless template.
+- [Contribute](https://github.com/renew-engine/renew/blob/main/CONTRIBUTING.md) or [report an issue](https://github.com/renew-engine/renew/issues).
+
+renew is in early development. APIs can change between releases.
+[Apache-2.0](https://github.com/renew-engine/renew/blob/main/LICENSE) · [Website](https://renew-engine.github.io/renew/) · [CI](https://github.com/renew-engine/renew/actions/workflows/ci.yml)
