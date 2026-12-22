@@ -26,7 +26,7 @@ multiplayer prediction and rollback, plus MP3 and Ogg Vorbis decoding.
 
 ## Try it without a GPU
 
-With [Rust](https://rustup.rs/) 1.97 or newer, run the same six gameplay simulations used in CI.
+With [Rust](https://rustup.rs/) 1.97 or newer, run the two gameplay scripts used in CI.
 
 ```sh
 git clone --branch v0.3.0 --depth 1 https://github.com/renew-engine/renew
@@ -34,7 +34,7 @@ cd renew
 cargo run --locked -p renew-sample-gameplay
 ```
 
-Each simulation prints a digest of its state history. The [release checks](https://github.com/renew-engine/renew/actions/runs/51080902556)
+The scripts print six digests covering physics, movement, tile editing and AI. The [release checks](https://github.com/renew-engine/renew/actions/runs/51080902556)
 matched all 21 engine digests across Windows, Linux, macOS, Android and iOS.
 
 ## Explore the engine
